@@ -30,6 +30,18 @@
     .potential-points { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
     .potential-points span { padding: 9px 14px; border: 1px solid rgba(137, 157, 124, .35); border-radius: 999px; font-size: .9rem; }
     @media (max-width: 600px) { .potential-highlight { margin-top: 28px; border-radius: 18px; } }
+    .desktop-release {
+      display:flex; align-items:center; gap:14px; max-width:480px;
+      margin:18px 0 0; padding:14px 18px; border-radius:16px;
+      border:1px solid rgba(137,157,124,.44); color:inherit; text-decoration:none;
+      background:linear-gradient(115deg,rgba(110,140,90,.19),rgba(110,140,90,.05));
+    }
+    .desktop-release:hover,.desktop-release:focus-visible { background:rgba(110,140,90,.26); border-color:currentColor }
+    .desktop-release svg { flex:none }
+    .desktop-release strong,.desktop-release small { display:block; line-height:1.4 }
+    .desktop-release small { font-size:.9rem; margin-top:2px; opacity:.86 }
+    .desktop-release svg:last-child { margin-left:auto }
+    .cta .windows-link { display:inline-flex; align-items:center; gap:10px }
   </style>
 
   <meta property="og:type" content="website" />
@@ -148,6 +160,12 @@
           <a class="button secondary" href="https://apps.apple.com/no/app/fornfunn/id6820731464?l=nb" target="_blank" rel="noopener">Last ned i App Store</a>
           <a class="button secondary" href="#bilder">Se appen</a>
         </div>
+
+        <a class="desktop-release" href="https://github.com/idlekilla/fornfunn-desktop/releases/tag/Fornfunn" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 1h8v8H1zM11 1h8v8h-8zM1 11h8v8H1zM11 11h8v8h-8z"/></svg>
+          <span><strong>Fornfunn for Windows</strong><small>Last ned PC-versjonen fra GitHub</small></span>
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        </a>
 
         <div class="mini-facts" aria-label="Nøkkelpunkter">
           <span>Android</span>
@@ -351,7 +369,7 @@
 
     <section class="cta section-pad">
       <div>
-        <p class="eyebrow">Android og iOS</p>
+        <p class="eyebrow">Android, iOS og Windows</p>
         <h2>Klar for neste tur?</h2>
         <p>Bruk Fornfunn til å gjøre registreringen enklere når funnet ligger foran deg.</p>
       </div>
@@ -359,6 +377,7 @@
       <div style="display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="button primary" href="https://play.google.com/store/apps/details?id=com.normannknot.fornfunn" target="_blank" rel="noopener">Åpne i Google Play</a>
         <a class="button secondary" href="https://apps.apple.com/no/app/fornfunn/id6820731464?l=nb" target="_blank" rel="noopener">Åpne i App Store</a>
+        <a class="button secondary windows-link" href="https://github.com/idlekilla/fornfunn-desktop/releases/tag/Fornfunn" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 1h8v8H1zM11 1h8v8h-8zM1 11h8v8H1zM11 11h8v8h-8z"/></svg>Windows på GitHub</a>
       </div>
     </section>
   </main>
